@@ -1,12 +1,22 @@
-# update-router-os
+# Update Mikrotik RouterOS
 
-Downloads RouterOS updates over SSH. The update is applied on the next reboot,
-so you can pick the moment.
+This repository contains scripts to update RouterOS and RouterBOOT firmware on MikroTik devices over SSH.
+
+## Usage
+
+Updating the system (RouterOS):
 
 ```bash
 ./update-router-os.sh                                   # check + download
 ./update-router-os.sh --host 192.168.88.1 --key ~/.ssh/mikrotik
 ./update-router-os.sh --reboot                          # download, then reboot
+```
+
+Updating the firmware:
+
+```bash
+./update-routerboard.sh                                 # stage firmware
+./update-routerboard.sh --reboot                        # stage, then reboot
 ```
 
 ## Options
