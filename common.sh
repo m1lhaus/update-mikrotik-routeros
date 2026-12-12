@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Shared options and SSH setup for update-router-os.sh and update-routerboard.sh.
+# Shared options and SSH setup for the update/reboot scripts.
 # Source this file, it parses "$@" and defines ros().
 
 HOST=192.168.0.1
@@ -16,7 +16,7 @@ Usage: ${0##*/} [options]
   --user USER   ssh user (default: $USER)
   --port PORT   ssh port (default: $PORT)
   --key FILE    ssh private key (default: ssh agent / ~/.ssh)
-  --reboot      reboot after updating, and wait for the router to come back
+  --reboot      ${REBOOT_HELP:-reboot after updating, and wait for the router to come back}
   -h, --help    show this help
 EOF
 }

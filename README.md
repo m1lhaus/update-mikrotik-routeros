@@ -56,3 +56,17 @@ Why each policy:
 | `write` | `check-for-updates`, `download` (`write` does not imply `read`) |
 | `policy` | `/system package update` requires it — see caveat below |
 | `reboot` | `/system reboot` |
+
+## Reboot
+
+`reboot-router.sh` is dedicated script that just reboots the device: connect, `/system reboot`, exit. It
+does not wait for the router to come back.
+
+```bash
+./reboot-router.sh
+./reboot-router.sh --host 192.168.88.1 --key ~/.ssh/mikrotik
+```
+
+Takes the same `--host`, `--user`, `--port` and `--key` options. `--reboot` is
+accepted so the same argument list works for all three scripts, but it has no
+effect here.
